@@ -7,6 +7,6 @@
 
  Use this:
  ```
- username - user: a@a.com  
- password - a
+ user: a@a.com  
+ pass: a
 ```
